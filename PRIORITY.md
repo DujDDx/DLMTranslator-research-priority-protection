@@ -21,6 +21,7 @@ This file lists the ideas and results in this repository with the earliest dates
 | 2026-11-20 18:03 | checkpoint `v2_sdar4_Afixwrv` (SHA-256 in `docs/ARTIFACTS.sha256`) | **slot-prefix reveal training** (`--p-reveal`) |
 | 2026-11-20 19:22 | `src/drafter/metricx_score.py`, failure_analysis §11–14 | independent MetricX-24 confirmation; pooled 1,500-sentence significance against SSBD |
 | 2026-11-21 04:45 | `src/drafter/stream.py` (`--order dr`, `--rev-skip`), failure_analysis §19–21 | **draft→revise scheduling** (low-latency point: 1.97 s CA-RAL against SSBD's 4.14 s); negative result for evidence-gated skipping |
+| 2026-11-21 07:46:25 | Bitcoin block 976869 (OpenTimestamps proof `MANIFEST.sha256.ots`, see `TIMESTAMP.md`) | **external, independent upper bound** on the existence of every file and artifact hash in snapshot `a3bb9b6` |
 | 2026-11-21 | `docs/results/related_work_check.md` | novelty check against 2025–2026 work (SpecRef, Speculative Correction, CDLM, DreamOn, DELA, Entropy-Valley, CoCommit, PDO, SSBD) |
 
 ## How to verify

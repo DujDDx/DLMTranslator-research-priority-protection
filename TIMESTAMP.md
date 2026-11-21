@@ -11,7 +11,20 @@
 - **SHA-256 of the file:** `94fb1dff095276e6f0febcf7d77b8bf76f6cd49afc74d317bc902292d852262f`
 - **Proof:** `MANIFEST.sha256.ots`
 
-When the proof is first created, it only holds the calendars' pending commitments. A few hours later, once the calendars have anchored them in a Bitcoin block, the full Bitcoin attestation can be added with:
+## Status: complete (Bitcoin-anchored)
+
+`MANIFEST.sha256.ots` now holds a Bitcoin attestation:
+
+- **Bitcoin block:** 976869
+- **Block hash:** `0000000000000000000098c4032d53acde3dd2638c6a8800b8166477d3f76875`
+- **Block time:** 2026-11-21 07:46:25 UTC
+- **Merkle root:** `67fd2fdd82bb6b54706519b84511d63cc5a7a3b1e4186288c7fce7827a0f3cb9`. It matches the value in the proof (`ots info MANIFEST.sha256.ots`). Checked against mempool.space.
+
+`MANIFEST.sha256`, and so every file and artifact hash it lists, existed no later than 2026-11-21 07:46:25 UTC.
+
+## How it was made
+
+When the proof was first created, it only holds the calendars' pending commitments. Once the calendars had anchored them in a Bitcoin block, the full attestation was added with `ots upgrade`. To check it yourself:
 
 ```bash
 pip install opentimestamps-client
